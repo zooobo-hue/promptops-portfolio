@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PromptOps — Prompt Engineering Showcase</title>
+</head>
+<body>
+  <h1>PromptOps Prompt Engineering</h1>
+  <p>Contact: <!--email_off-->22f1000297@ds.study.iitm.ac.in<!--/email_off--></p>
+
+  <h2>Problems with original prompt</h2>
+  <ol>
+    <li>No JSON schema defined — output format was ambiguous</li>
+    <li>Missing fields and no type definitions for salary, location, etc.</li>
+    <li>No role or system context given to the model</li>
+    <li>No few-shot examples provided</li>
+    <li>No edge case handling for missing or null data</li>
+  </ol>
+
+  <h2>Improved Prompt</h2>
+  <pre>
+You are a structured data extraction engine. Output ONLY valid JSON.
+[full prompt as designed above...]
+  </pre>
+</body>
+</html>
